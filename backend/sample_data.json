@@ -1,0 +1,12 @@
+{
+  "tenant_id": "tenant-acme",
+  "ledgers": [
+    {"ledger_name": "Trade Receivables - Domestic", "category": "Current Asset"},
+    {"ledger_name": "Depreciation on Plant & Machinery", "category": "Expense"},
+    {"ledger_name": "Long-term Borrowings", "category": "Non-Current Liability"}
+  ],
+  "classify_request": {
+    "tenant_id": "tenant-acme",
+    "ledger_name": "Prepaid Insurance"
+  }
+}
